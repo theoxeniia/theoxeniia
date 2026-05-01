@@ -53,7 +53,7 @@ I am a results-driven professional transitioning into Data Analytics. I speciali
 ---
 
 ### 📫 Connect with me:
-- **LinkedIn:** [link](https://www.linkedin.com/in/kseniiaserova/)
-- **Telegram:** [link](https://t.me/theoxeniia)
+- **LinkedIn:** [https://www.linkedin.com/in/kseniiaserova/](https://www.linkedin.com/in/kseniiaserova/)
+- **Telegram:** [https://t.me/theoxeniia](https://t.me/theoxeniia)
 - **Email:** [serovakseniaa@gmail.com]
 
